@@ -1,0 +1,36 @@
+{
+  "info": {
+    "name": "Regery Domain Check",
+    "_postman_id": "regery-domain-check",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Check Domain",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Cookie",
+            "value": "{{cookie}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{{body}}"
+        },
+        "url": {
+          "raw": "https://regery.com/api/v1/rg/storeopen/checkdomain",
+          "protocol": "https",
+          "host": ["regery", "com"],
+          "path": ["api", "v1", "rg", "storeopen", "checkdomain"]
+        }
+      }
+    }
+  ]
+}
+
